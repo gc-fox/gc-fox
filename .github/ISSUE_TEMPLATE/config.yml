@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question
+    url: https://github.com/gc-fox/gc-fox/discussions/new?category=q-a
+    about: How do I ...? Ask here, in English or German.
+  - name: Feature request or idea
+    url: https://github.com/gc-fox/gc-fox/discussions/new?category=ideas
+    about: Suggest something new. Others can vote for it.
+  - name: Feedback and everything else
+    url: https://github.com/gc-fox/gc-fox/discussions
+    about: Tell us how you use gc-fox, or show your filters and plugins.
+  - name: Not public
+    url: https://gc-fox.spazierenmitziel.online/#community
+    about: Prefer e-mail? The address is on the website.

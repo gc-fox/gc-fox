@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>gc-fox — Your Geocaching Workflow, Sorted</title>
+  <meta name="description" content="Open-source geocache management tool. The spiritual successor to GSAK (Geocaching Swiss Army Knife), built with modern architecture.">
+
+  <!-- Fonts -->
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="/" class="nav__brand">
+        <img src="img/logo.svg" alt="" style="border-radius: 4px;">
+        <span class="nav__brand-text">gc-fox</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#screenshots">Screenshots</a></li>
+        <li><a href="#download">Download</a></li>
+        <li><a href="docs/getting-started.html">Docs</a></li>
+        <li><a href="https://github.com/gc-fox/gc-fox" class="nav__cta">GitHub</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero__cave">
+      <div class="hero__topo"></div>
+      <div class="hero__glow"></div>
+    </div>
+    <div class="hero__content">
+      <img src="img/fox-in-box-dark.svg" alt="" class="hero__fox">
+      <div class="hero__badge">Open Source · Beta</div>
+      <h1 class="hero__title">Your Geocaching<br>Workflow, Sorted</h1>
+      <p class="hero__subtitle">
+        gc-fox is the modern, open-source successor to GSAK.
+        Import from GPX, GSAK databases, and Adventure Labs.
+        Filter, tag, and manage your caches with ease.
+      </p>
+      <p class="hero__subtitle">
+        BETA — not yet included: Geocaching.com API (Opencaching API is supported), mobile app, and more.
+      </p>
+      <div class="hero__actions">
+        <a href="#download" class="btn btn--primary btn--lg">Download Beta</a>
+        <a href="docs/getting-started.html" class="btn btn--secondary btn--lg">Get Started</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 style="margin-bottom: var(--space-sm);">Built for Geocachers, by Geocachers</h2>
+      <p class="text-muted">Everything you need to manage your geocaching life in one place.</p>
+
+      <div class="features__grid">
+        <div class="feature-card">
+          <div class="feature-card__icon">📥</div>
+          <h3 class="feature-card__title">Multi-Source Import</h3>
+          <p class="feature-card__desc">
+            Import from GPX files, Pocket Queries, GSAK databases, and Adventure Lab exports.
+            One unified database — no more juggling multiple files.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🏷️</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-cache-list.webp">Smart Tagging</a></h3>
+          <p class="feature-card__desc">
+            Many-to-many tags replace GSAK's separate databases.
+            A cache can live in multiple collections simultaneously.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🗺️</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-map-view.webp">Interactive Map</a></h3>
+          <p class="feature-card__desc">
+            Visualize your caches on an interactive map. Draw search areas,
+            use offline maps, and send caches to your Garmin (not yet tested with a real device).
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">📊</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-filter.webp">Advanced Filtering</a></h3>
+          <p class="feature-card__desc">
+            Filter by type, difficulty, terrain, size, status, attributes,
+            distance, and custom tags. Save and reuse filter presets.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🔄</div>
+          <h3 class="feature-card__title">GSAK Migration</h3>
+          <p class="feature-card__desc">
+            Direct import from GSAK SQLite databases. Preserves tags,
+            corrected coordinates, logs, waypoints, and user notes.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🔌</div>
+          <h3 class="feature-card__title">Python Plugins</h3>
+          <p class="feature-card__desc">
+            Extend gc-fox with small Python scripts: your own filters, tools,
+            bulk actions, importers and exporters.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🧭</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-route.webp">Route Planning</a></h3>
+          <p class="feature-card__desc">
+            Plan a walk, bike tour or drive and see every cache along the way, with an itinerary in the right order.
+            <a href="docs/features.html#routing">More</a>
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">📅</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-dashboard.webp">Dashboard &amp; Calendar</a></h3>
+          <p class="feature-card__desc">
+            Upcoming events, latest additions, and the days you still need a find on, also as a subscription for your calendar app.
+            <a href="docs/features.html#dashboard">More</a>
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">📈</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-statistics.webp">Statistics</a></h3>
+          <p class="feature-card__desc">
+            Finds over time, by type, size and attribute, plus D/T, Jasmer and found-date tables that list the caches you are missing.
+            <a href="docs/features.html#statistics">More</a>
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🌍</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-find-maps.webp">Maps of Your Finds</a></h3>
+          <p class="feature-card__desc">
+            See where you have been: the world, continents, countries, regions and counties, coloured by number of finds.
+            <a href="docs/features.html#find-maps">More</a>
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🔬</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-adventure-labs.webp">Adventure Labs</a></h3>
+          <p class="feature-card__desc">
+            Adventures and their stages next to your other caches, on the map, in filters, and with their own statistics.
+            <a href="docs/features.html#adventure-labs">More</a>
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🐞</div>
+          <h3 class="feature-card__title"><a class="feature-card__zoom" href="img/screenshot-trackable-detail.webp">Trackables</a></h3>
+          <p class="feature-card__desc">
+            Your travel bugs and geocoins with state, log history and a map of their journey. Log them by tracking code.
+            <a href="docs/features.html#trackables">More</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots Section -->
+  <section class="section section--dark" id="screenshots">
+    <div class="container">
+      <h2 style="margin-bottom: var(--space-sm);">See It in Action</h2>
+      <p class="text-muted" style="max-width: 600px;">
+        A clean, focused interface designed for managing large cache collections.
+      </p>
+      <p class="text-muted" style="max-width: 600px; font-size: 0.875rem;">
+        Demo data: the caches on the maps are invented.
+      </p>
+
+      <div class="screenshots__grid">
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-cache-list.webp" alt="Cache list" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Cache list with sorting, filtering, and tag management (large layout)</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-split-view.webp" alt="Cache list next to the map" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Split view shows filtered caches on map</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-map-view.webp" alt="Map with a drawn search area" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Interactive map: draw a search area, then filter, save or fetch the caches inside</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-cache-detail.webp" alt="Cache detail page" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Full cache detail with map, hint, attributes and waypoints (incl. spoiler for a mystery, in accordance with the owner)</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-event-calendar.webp" alt="Event calendar" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Upcoming events, each with an iCal entry for your calendar</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-bulk-logging.webp" alt="Bulk logging" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Import your field notes and bulk upload your logs</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-route.webp" alt="Route with caches along the way" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Route planning: a bike tour and the caches along the way</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-route-itinerary.webp" alt="Route itinerary" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Itinerary: stops and caches in the order you reach them</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-dashboard.webp" alt="Dashboard with calendar" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Dashboard with calendar, missing days and latest additions</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-statistics.webp" alt="Statistics" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Statistics: your finds over time</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-dt-matrix.webp" alt="Difficulty/terrain and found-date tables" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">D/T and found-date tables, with a search for the missing ones</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-find-maps.webp" alt="World map of finds" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Maps of your finds, from the world down to counties</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-adventure-labs.webp" alt="Adventure Lab statistics" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Adventure Labs with their own statistics</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-trackables.webp" alt="Trackables list" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Your trackables with state, location and distance</div>
+        </div>
+
+        <div class="screenshot-card">
+          <div class="screenshot-card__image">
+            <img src="img/screenshot-trackable-detail.webp" alt="Trackable with movement map" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="screenshot-card__caption">Trackables with log history and a map of their journey</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Section -->
+  <section class="section" id="download">
+    <div class="container">
+      <div class="text-center">
+        <h2 style="margin-bottom: var(--space-sm);">Download gc-fox</h2>
+        <p class="text-muted" style="max-width: 600px; margin: 0 auto;">
+          Available for Windows, macOS, and Linux. Currently in beta —
+          feedback and bug reports are welcome.
+        </p>
+      </div>
+
+      <div class="download__grid">
+        <div class="download-card">
+          <div class="download-card__icon">🪟</div>
+          <div class="download-card__platform">Windows</div>
+          <div class="download-card__version">64-bit · ZIP (<code>gc-fox-windows.zip</code>)</div>
+          <a href="https://github.com/gc-fox/gc-fox/releases" class="btn btn--primary">Download</a>
+        </div>
+
+        <div class="download-card">
+          <div class="download-card__icon">🍎</div>
+          <div class="download-card__platform">macOS</div>
+          <div class="download-card__version">Apple Silicon · ZIP (<code>gc-fox-macos.zip</code>)</div>
+          <a href="https://github.com/gc-fox/gc-fox/releases" class="btn btn--primary">Download</a>
+        </div>
+
+        <div class="download-card">
+          <div class="download-card__icon">🐧</div>
+          <div class="download-card__platform">Linux</div>
+          <div class="download-card__version">64-bit · tar.gz (<code>gc-fox-linux.tar.gz</code>)</div>
+          <a href="https://github.com/gc-fox/gc-fox/releases" class="btn btn--primary">Download</a>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: var(--space-2xl);">
+        <p class="text-muted" style="font-size: 0.875rem; margin: 0 auto; text-align: center;">
+          All downloads are from <a href="https://github.com/gc-fox/gc-fox/releases">GitHub Releases</a>.
+          <br>Extract the archive and run the app — no Python installation required.
+          See the <a href="docs/install.html">install instructions</a> (macOS needs one Terminal command first).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Documentation Preview -->
+  <section class="section section--green" id="docs">
+    <div class="container">
+      <div class="text-center">
+        <h2 style="margin-bottom: var(--space-sm);">Documentation</h2>
+        <p style="opacity: 0.85; max-width: 600px; margin: 0 auto;">
+          Get up and running quickly with our getting started guides.
+        </p>
+      </div>
+
+      <div class="docs__grid">
+        <a href="docs/getting-started.html" class="doc-card">
+          <div class="doc-card__icon">🚀</div>
+          <div class="doc-card__title">Getting Started</div>
+          <div class="doc-card__desc">
+            Install gc-fox, import your first caches, and set up your workflow.
+          </div>
+          <span class="doc-card__link">Read guide →</span>
+        </a>
+
+        <a href="docs/features.html" class="doc-card">
+          <div class="doc-card__icon">🧭</div>
+          <div class="doc-card__title">Features</div>
+          <div class="doc-card__desc">
+            Maps, routes, dashboard, statistics, Adventure Labs, trackables and more, with pictures.
+          </div>
+          <span class="doc-card__link">Take the tour →</span>
+        </a>
+
+        <a href="docs/install.html" class="doc-card">
+          <div class="doc-card__icon">💿</div>
+          <div class="doc-card__title">Installation</div>
+          <div class="doc-card__desc">
+            Platform-specific install instructions for Windows, macOS, and Linux.
+          </div>
+          <span class="doc-card__link">View instructions →</span>
+        </a>
+
+        <a href="docs/accounts.html" class="doc-card">
+          <div class="doc-card__icon">🔑</div>
+          <div class="doc-card__title">Linking Your Accounts</div>
+          <div class="doc-card__desc">
+            Connect geocaching.com and Opencaching, and learn about the risks and how your passwords are stored.
+          </div>
+          <span class="doc-card__link">Link accounts →</span>
+        </a>
+
+        <a href="docs/importing.html" class="doc-card">
+          <div class="doc-card__icon">📥</div>
+          <div class="doc-card__title">Importing Data</div>
+          <div class="doc-card__desc">
+            How to import from GPX, GSAK databases, and Adventure Lab exports.
+          </div>
+          <span class="doc-card__link">Learn more →</span>
+        </a>
+
+        <a href="docs/migrating-from-gsak.html" class="doc-card">
+          <div class="doc-card__icon">🔄</div>
+          <div class="doc-card__title">Migrating from GSAK</div>
+          <div class="doc-card__desc">
+            Step-by-step guide to move your existing GSAK data into gc-fox.
+          </div>
+          <span class="doc-card__link">Start migrating →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="section" id="community">
+    <div class="container">
+      <div class="text-center">
+        <h2 style="margin-bottom: var(--space-sm);">Get Involved</h2>
+        <p class="text-muted" style="max-width: 600px; margin: 0 auto;">
+          gc-fox is young, and your feedback decides what comes next. English and German are both fine.
+        </p>
+      </div>
+
+      <div class="docs__grid">
+        <a href="https://github.com/gc-fox/gc-fox/issues/new?template=bug_report.yml" class="doc-card">
+          <div class="doc-card__icon">🐞</div>
+          <div class="doc-card__title">Report a Bug</div>
+          <div class="doc-card__desc">
+            Something is broken? The form takes a few minutes. In gc-fox, <strong>Help</strong> fills in part of it for you.
+          </div>
+          <span class="doc-card__link">Report it →</span>
+        </a>
+
+        <a href="https://github.com/gc-fox/gc-fox/discussions/new?category=q-a" class="doc-card">
+          <div class="doc-card__icon">💬</div>
+          <div class="doc-card__title">Ask a Question</div>
+          <div class="doc-card__desc">
+            How do I …? Ask the community and the developer.
+          </div>
+          <span class="doc-card__link">Ask →</span>
+        </a>
+
+        <a href="https://github.com/gc-fox/gc-fox/discussions/new?category=ideas" class="doc-card">
+          <div class="doc-card__icon">💡</div>
+          <div class="doc-card__title">Suggest a Feature</div>
+          <div class="doc-card__desc">
+            Missing something you had in GSAK? Suggest it, and vote for the ideas of others.
+          </div>
+          <span class="doc-card__link">Suggest it →</span>
+        </a>
+
+        <a href="https://github.com/gc-fox/gc-fox/issues/new?template=translation.yml" class="doc-card">
+          <div class="doc-card__icon">🌍</div>
+          <div class="doc-card__title">Translate</div>
+          <div class="doc-card__desc">
+            gc-fox speaks English and German. Bring it to your language, no programming needed.
+          </div>
+          <span class="doc-card__link">Help translate →</span>
+        </a>
+
+        <a href="https://github.com/gc-fox/gc-fox/blob/main/CONTRIBUTING.md" class="doc-card">
+          <div class="doc-card__icon">🛠️</div>
+          <div class="doc-card__title">Contribute</div>
+          <div class="doc-card__desc">
+            Code, plugins or documentation: how to set up the project and send a change.
+          </div>
+          <span class="doc-card__link">Read how →</span>
+        </a>
+      </div>
+
+      <p class="text-muted text-center" style="font-size: 0.875rem; margin: var(--space-xl) auto 0;">
+        Posting on GitHub needs a free account. No account, or not for the public?
+        Write to <a href="mailto:gc-fox@spazierenmitziel.online">gc-fox@spazierenmitziel.online</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="/" style="margin-bottom: var(--space-md); display: inline-block;">
+            <img src="img/logo-dark.svg" alt="gc-fox" height="56">
+          </a>
+          <p>
+            Open-source geocache management tool.
+            The spiritual successor to GSAK (Geocaching Swiss Army Knife),
+            built with Python and Django.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer__heading">Project</div>
+          <ul class="footer__links">
+            <li><a href="https://github.com/gc-fox/gc-fox">Source Code</a></li>
+            <li><a href="https://github.com/gc-fox/gc-fox/releases">Releases</a></li>
+            <li><a href="https://github.com/gc-fox/gc-fox/issues">Issues</a></li>
+            <li><a href="https://github.com/gc-fox/gc-fox/blob/main/LICENSE">License</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__heading">Documentation</div>
+          <ul class="footer__links">
+            <li><a href="docs/getting-started.html">Getting Started</a></li>
+            <li><a href="docs/install.html">Installation</a></li>
+            <li><a href="docs/accounts.html">Linking Accounts</a></li>
+            <li><a href="docs/importing.html">Importing Data</a></li>
+            <li><a href="docs/migrating-from-gsak.html">GSAK Migration</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__heading">Community</div>
+          <ul class="footer__links">
+            <li><a href="https://github.com/gc-fox/gc-fox">GitHub</a></li>
+            <li><a href="https://github.com/gc-fox/gc-fox/issues/new?template=bug_report.yml">Report a Bug</a></li>
+            <li><a href="https://github.com/gc-fox/gc-fox/discussions">Discussions</a></li>
+            <li><a href="https://github.com/gc-fox/gc-fox/issues/new?template=translation.yml">Help Translate</a></li>
+            <li><a href="mailto:gc-fox@spazierenmitziel.online">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026 gc-fox Contributors. Open source under the Apache License 2.0.</span>
+        <div class="footer__social">
+          <a href="impressum.html">Legal notice / Impressum</a>
+          <a href="privacy.html">Privacy / Datenschutz</a>
+          <a href="https://github.com/gc-fox/gc-fox" title="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot enlarged">
+    <button class="lightbox__close" aria-label="Close">&times;</button>
+    <img class="lightbox__img" src="" alt="">
+  </div>
+
+  <script>
+    (function () {
+      const lightbox = document.getElementById('lightbox');
+      const lbImg    = lightbox.querySelector('.lightbox__img');
+      const lbClose  = lightbox.querySelector('.lightbox__close');
+
+      function open(src, alt) {
+        lbImg.src = src;
+        lbImg.alt = alt || '';
+        lightbox.classList.add('lightbox--open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function close() {
+        lightbox.classList.remove('lightbox--open');
+        document.body.style.overflow = '';
+        lbImg.src = '';
+      }
+
+      // Wire up all screenshot cards that contain an img
+      document.querySelectorAll('.screenshot-card__image').forEach(function (card) {
+        const img = card.querySelector('img');
+        if (!img) return;
+        card.style.cursor = 'zoom-in';
+        card.addEventListener('click', function () { open(img.src, img.alt); });
+      });
+
+      // Feature cards with a picture open it in place
+      document.querySelectorAll('.feature-card__zoom').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+          e.preventDefault();
+          open(link.href, link.textContent);
+        });
+      });
+
+      lbClose.addEventListener('click', close);
+      lightbox.addEventListener('click', function (e) { if (e.target === lightbox) close(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    })();
+  </script>
+
+</body>
+</html>

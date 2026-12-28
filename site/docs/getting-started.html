@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting Started — gc-fox</title>
+  <meta name="description" content="Get up and running with gc-fox, the open-source geocache management tool.">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__brand">
+        <img src="../img/logo.svg" alt="" style="border-radius: 4px;">
+        <span class="nav__brand-text">gc-fox</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="../index.html#features">Features</a></li>
+        <li><a href="../index.html#screenshots">Screenshots</a></li>
+        <li><a href="../index.html#download">Download</a></li>
+        <li><a href="getting-started.html">Docs</a></li>
+        <li><a href="https://github.com/gc-fox/gc-fox" class="nav__cta">GitHub</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Getting Started</h1>
+      <p>Install gc-fox, import your first caches, and start managing your geocaching life.</p>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="container" style="max-width: 800px;">
+
+      <h2 id="overview">Overview</h2>
+      <p>
+        gc-fox is a standalone desktop application — no Python installation required.
+        Download the archive for your platform, extract it, run the app, and you're ready to go.
+      </p>
+      <p>
+        If you're coming from GSAK, see the <a href="migrating-from-gsak.html">GSAK migration guide</a>
+        for step-by-step instructions on importing your existing data.
+      </p>
+
+      <h2 id="quick-start">Quick Start</h2>
+
+      <h3>1. Download &amp; Extract</h3>
+      <p>
+        Download the latest beta release for your platform from the
+        <a href="../index.html#download">download section</a> or directly from
+        <a href="https://github.com/gc-fox/gc-fox/releases">GitHub Releases</a>,
+        then extract the archive (<code>.zip</code> on Windows/macOS, <code>.tar.gz</code> on Linux).
+      </p>
+      <p>
+        See the <a href="install.html">installation instructions</a> for platform-specific
+        details — in particular, macOS needs one Terminal command to clear quarantine before the app will run.
+      </p>
+
+      <h3>2. Launch gc-fox</h3>
+      <p>
+        Run the <code>gc-fox</code> executable from the extracted folder
+        (<code>gc-fox.exe</code> on Windows, <code>./gc-fox</code> on macOS/Linux).
+        It starts a local server and opens gc-fox in your default browser automatically.
+      </p>
+      <p>
+        The first launch creates a new SQLite database in your user data folder,
+        <code>~/.gc-fox/</code> (on Windows, <code>%USERPROFILE%\.gc-fox\</code>).
+      </p>
+
+      <h3>3. Link Your Accounts</h3>
+      <p>
+        This step is optional, but gc-fox can do more with it: recognize your own finds, send logs and
+        sync your trackables. For geocaching.com, please read
+        <a href="accounts.html#risk">the risks</a> first.
+      </p>
+      <ol>
+        <li>Go to <strong>Settings → Accounts</strong></li>
+        <li>Enter your username and password for the site, then click <strong>Add</strong></li>
+        <li>For geocaching.com allow the website access and click <strong>Test</strong>, for Opencaching click <strong>Authorize</strong></li>
+      </ol>
+      <p>
+        See <a href="accounts.html">Linking Your Accounts</a> for the details, including how your
+        passwords are stored.
+      </p>
+
+      <h3>4. Import Your First Caches</h3>
+      <p>
+        The quickest way to get started is importing a GPX file from geocaching.com:
+      </p>
+      <ol>
+        <li>Go to <strong>Import → GPX / Pocket Query</strong></li>
+        <li>Select your <code>.gpx</code> or <code>.zip</code> file</li>
+        <li>Click <strong>Import</strong> and wait for the background task to complete</li>
+      </ol>
+      <p>
+        gc-fox also supports importing from:
+      </p>
+      <ul>
+        <li><strong>GSAK databases</strong> — select your <code>sqlite.db3</code> file</li>
+        <li><strong>Adventure Lab exports</strong> — GPX files from the lab2gpx tool</li>
+      </ul>
+      <p>
+        See <a href="importing.html">Importing Data</a> for full details.
+      </p>
+
+      <h3>5. Set Your Location</h3>
+      <p>
+        For distance and bearing calculations, set your home location:
+      </p>
+      <ol>
+        <li>Go to <strong>Settings → Locations</strong></li>
+        <li>Add a location with your home coordinates</li>
+        <li>Set it as your default location</li>
+      </ol>
+      <p>
+        Distance and bearing from your location will appear in the cache list automatically.
+      </p>
+
+      <h3>6. Explore &amp; Filter</h3>
+      <p>
+        With caches imported, you can:
+      </p>
+      <ul>
+        <li><strong>Browse the list</strong> — sort by any column, click headers to configure</li>
+        <li><strong>Apply filters</strong> — by type, difficulty, terrain, size, status, tags</li>
+        <li><strong>View on map</strong> — interactive map with search area drawing</li>
+        <li><strong>Tag caches</strong> — organize with many-to-many tags (replaces GSAK databases)</li>
+      </ul>
+
+      <h2 id="next-steps">Next Steps</h2>
+      <ul>
+        <li><a href="features.html">Features</a> — everything gc-fox can do, with pictures</li>
+        <li><a href="accounts.html">Linking Your Accounts</a> — geocaching.com and Opencaching</li>
+        <li><a href="importing.html">Importing Data</a> — GPX, GSAK, Adventure Lab details</li>
+        <li><a href="migrating-from-gsak.html">Migrating from GSAK</a> — step-by-step migration guide</li>
+        <li><a href="install.html">Installation</a> — platform-specific install instructions, and <a href="install.html#updating">how to update</a></li>
+        <li><a href="../index.html#community">Questions, bugs, ideas</a> — how to reach us and how to help</li>
+        <li><a href="https://github.com/gc-fox/gc-fox">GitHub Repository</a> — source code</li>
+      </ul>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>&copy; 2026 gc-fox Contributors. Open source under the Apache License 2.0.</span>
+        <div class="footer__social">
+          <a href="../impressum.html">Legal notice / Impressum</a>
+          <a href="../privacy.html">Privacy / Datenschutz</a>
+          <a href="https://github.com/gc-fox/gc-fox" title="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

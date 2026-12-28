@@ -1,0 +1,34 @@
+name: Translation
+description: Offer a new language, or report a text that is wrong, missing or could be better
+labels: [translation]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        gc-fox comes in English and German. More languages are very welcome, and you need no programming skills.
+
+        You don't have to do everything from scratch: we can generate an automatically translated first version for you to carefully review and improve.
+
+        How it works: [Translators wanted](https://github.com/gc-fox/gc-fox/blob/main/CONTRIBUTING.md#translators-wanted)
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Dutch
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - I would like to translate gc-fox into this language
+        - I would like to help with an existing translation
+        - A text is wrong, not translated or could be better
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a wrong text, please say where you see it, what it says and what it should say.

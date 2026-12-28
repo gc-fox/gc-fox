@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in gc-fox is broken or behaves unexpectedly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting this. You can write in **English or German**.
+
+        This page is public: please leave out passwords, solved coordinates of mysteries and your home position.
+  - type: input
+    id: version
+    attributes:
+      label: gc-fox version
+      description: Shown in gc-fox under **Help**. Its link "Report a bug" fills this in for you.
+      placeholder: v0.9.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: The steps that lead to the problem. If it concerns one cache or trackable, its code helps.
+      placeholder: |
+        1. Open the map
+        2. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+      description: Screenshots are welcome, just drag them into the field.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error message or log (optional)
+      description: |
+        The log file is `.gc-fox/logs/gc-fox.log` in your user folder. The last lines before the problem are enough.
+        It can contain your geocaching name and cache codes, so have a look before you paste it.
+      render: text

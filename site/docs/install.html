@@ -1,0 +1,258 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Installation — gc-fox</title>
+  <meta name="description" content="Install gc-fox on Windows, macOS, or Linux.">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__brand">
+        <img src="../img/logo.svg" alt="" style="border-radius: 4px;">
+        <span class="nav__brand-text">gc-fox</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="../index.html#features">Features</a></li>
+        <li><a href="../index.html#screenshots">Screenshots</a></li>
+        <li><a href="../index.html#download">Download</a></li>
+        <li><a href="getting-started.html">Docs</a></li>
+        <li><a href="https://github.com/gc-fox/gc-fox" class="nav__cta">GitHub</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Installation</h1>
+      <p>Platform-specific instructions for installing gc-fox.</p>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="container" style="max-width: 800px;">
+
+      <h2 id="requirements">System Requirements</h2>
+      <ul>
+        <li><strong>OS:</strong> Windows 10/11 (64-bit), macOS on Apple Silicon (M1 or newer), or 64-bit Linux (Ubuntu 22.04+, Fedora 38+)</li>
+        <li><strong>RAM:</strong> 2 GB minimum (4 GB recommended for large collections)</li>
+        <li><strong>Disk:</strong> 200 MB for the application + space for your cache database</li>
+        <li><strong>Other:</strong> No Python or other dependencies required — everything is bundled</li>
+      </ul>
+
+      <h2 id="windows">Windows</h2>
+      <ol>
+        <li>
+          Download <code>gc-fox-windows.zip</code> from
+          <a href="../index.html#download">GitHub Releases</a>
+        </li>
+        <li>Right-click the ZIP → <strong>Extract All…</strong> into a folder of your choice</li>
+        <li>Open the extracted <code>gc-fox</code> folder and run <code>gc-fox.exe</code></li>
+        <li>Your browser opens to the app automatically once the local server starts</li>
+      </ol>
+
+      <h3>Windows Notes</h3>
+      <ul>
+        <li>
+          There is no installer yet — gc-fox runs straight from the extracted
+          folder. Keep the folder somewhere stable, then right-click
+          <code>gc-fox.exe</code> → <strong>Send to → Desktop (create shortcut)</strong>
+          for easy access.
+        </li>
+        <li>
+          Windows SmartScreen may warn about the unsigned app
+          ("Windows protected your PC"). Click <strong>More info → Run anyway</strong> to proceed.
+        </li>
+        <li>
+          Your data (database, logs, backups) is stored in
+          <code>%USERPROFILE%\.gc-fox\</code> — the database is
+          <code>%USERPROFILE%\.gc-fox\db.sqlite3</code>.
+        </li>
+        <li>
+          To uninstall: delete the extracted <code>gc-fox</code> folder, and delete
+          <code>%USERPROFILE%\.gc-fox\</code> to remove your data.
+        </li>
+      </ul>
+
+      <h2 id="macos">macOS</h2>
+      <p>
+        The macOS build is for <strong>Apple Silicon</strong> (M1 or newer). It is
+        not yet signed or notarized by Apple, so macOS quarantines it on download —
+        clearing that takes one Terminal command.
+      </p>
+      <ol>
+        <li>
+          Download <code>gc-fox-macos.zip</code> from
+          <a href="../index.html#download">GitHub Releases</a>
+        </li>
+        <li>Double-click the ZIP in Finder to extract the <code>gc-fox</code> folder (e.g. into <code>~/Downloads</code>)</li>
+        <li>
+          Open <strong>Terminal</strong>, clear the quarantine flag, then launch:
+          <pre><code>cd ~/Downloads/gc-fox
+xattr -dr com.apple.quarantine .
+./gc-fox</code></pre>
+        </li>
+        <li>Your browser opens to the app automatically once the local server starts</li>
+      </ol>
+
+      <h3>macOS Notes</h3>
+      <ul>
+        <li>
+          <strong>Why the Terminal step?</strong> The app bundles many unsigned
+          libraries. Without clearing quarantine, macOS blocks each one individually
+          (e.g. <code>_struct.cpython-314-darwin.so</code>) and the GUI
+          "Open Anyway" button would need a click per file. <code>xattr -dr</code>
+          clears them all at once — you only need it the first time after downloading.
+        </li>
+        <li>
+          Only Apple Silicon builds are produced right now. Intel Macs are not
+          supported by the current release.
+        </li>
+        <li>
+          Your data (database, logs, backups) is stored in
+          <code>~/.gc-fox/</code> — the database is <code>~/.gc-fox/db.sqlite3</code>.
+        </li>
+        <li>
+          To uninstall: delete the extracted <code>gc-fox</code> folder, and delete
+          <code>~/.gc-fox/</code> to remove your data.
+        </li>
+      </ul>
+
+      <h2 id="linux">Linux</h2>
+      <ol>
+        <li>
+          Download <code>gc-fox-linux.tar.gz</code> from
+          <a href="../index.html#download">GitHub Releases</a>
+        </li>
+        <li>Extract it: <code>tar -xzf gc-fox-linux.tar.gz</code></li>
+        <li>Run it: <code>./gc-fox/gc-fox</code></li>
+        <li>Your browser opens to the app automatically once the local server starts</li>
+      </ol>
+
+      <h3>Optional: Desktop Integration</h3>
+      <p>To add a desktop entry and menu shortcut (adjust the path to where you extracted the folder):</p>
+      <pre><code># Create a desktop entry
+mkdir -p ~/.local/share/applications
+cat > ~/.local/share/applications/gc-fox.desktop &lt;&lt;'EOF'
+[Desktop Entry]
+Name=gc-fox
+Comment=Geocache Management Tool
+Exec=/path/to/gc-fox/gc-fox
+Icon=utilities-terminal
+Type=Application
+Categories=Utility;
+EOF
+
+# Update icon cache
+update-desktop-database ~/.local/share/applications/</code></pre>
+
+      <h3>Linux Notes</h3>
+      <ul>
+        <li>
+          gc-fox runs from the extracted folder — no installation or root
+          privileges required.
+        </li>
+        <li>
+          Your data (database, logs, backups) is stored in
+          <code>~/.gc-fox/</code> — the database is <code>~/.gc-fox/db.sqlite3</code>.
+        </li>
+        <li>
+          To uninstall: delete the extracted <code>gc-fox</code> folder, and delete
+          <code>~/.gc-fox/</code> to remove your data.
+        </li>
+      </ul>
+
+      <h2 id="updating">Updating gc-fox</h2>
+      <p>
+        Your caches, settings and backups are stored in your user folder
+        (<code>%USERPROFILE%\.gc-fox\</code> on Windows, <code>~/.gc-fox/</code> on macOS and
+        Linux), not in the program folder. Replacing the program does not touch them.
+      </p>
+      <p>
+        When a new version is out, gc-fox shows a yellow <strong>Update</strong> badge at the
+        top with a link to the download. To find out, it asks GitHub at most once a day while it is
+        running and sends only its own version number. You can switch this off under
+        <strong>Settings &gt; General</strong>.
+      </p>
+      <ol>
+        <li>Close gc-fox, including its console window.</li>
+        <li>
+          Download the new version and extract it into a <strong>new folder</strong>.
+          Do not extract it over the old one, because leftover files can cause problems.
+        </li>
+        <li>
+          Start gc-fox from the new folder. On macOS, clear the quarantine flag first,
+          <a href="#macos">as for the first installation</a>.
+        </li>
+        <li>
+          Once everything works, delete the old program folder and point your
+          shortcut or desktop entry to the new one.
+        </li>
+      </ol>
+      <p>
+        If the new version needs to change the database, it does so on the first start.
+        It saves a copy in the <code>backups</code> folder inside <code>.gc-fox</code> first,
+        so a large database needs enough free disk space and that start takes longer.
+        If you use several profiles, each one is updated when you first open it.
+      </p>
+
+      <h3 id="going-back">Going Back to the Previous Version</h3>
+      <p>
+        An older version may not work with a database that a newer one has updated.
+        To go back, restore the copy made before the update as well. Anything you
+        changed since then is lost.
+      </p>
+      <ol>
+        <li>Close gc-fox and open the <code>.gc-fox</code> folder.</li>
+        <li>
+          Move <code>db.sqlite3</code> to another place, together with
+          <code>db.sqlite3-wal</code> and <code>db.sqlite3-shm</code> if they exist.
+        </li>
+        <li>
+          Copy the newest <code>db.sqlite3.pre-migrate-….bak</code> from <code>backups</code>
+          into <code>.gc-fox</code> and rename the copy to <code>db.sqlite3</code>.
+        </li>
+        <li>Start the old version.</li>
+      </ol>
+
+      <h2 id="from-source">Building from Source</h2>
+      <p>
+        For developers who want to run gc-fox from source:
+      </p>
+      <pre><code># Clone the repository
+git clone https://github.com/gc-fox/gc-fox.git
+cd gc-fox
+
+# Install dependencies with uv
+uv sync
+
+# Run the development server
+uv run python manage.py migrate
+uv run python manage.py runserver 127.0.0.1:8000</code></pre>
+      <p>
+        See the project README for development setup details.
+      </p>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>&copy; 2026 gc-fox Contributors. Open source under the Apache License 2.0.</span>
+        <div class="footer__social">
+          <a href="../impressum.html">Legal notice / Impressum</a>
+          <a href="../privacy.html">Privacy / Datenschutz</a>
+          <a href="https://github.com/gc-fox/gc-fox" title="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

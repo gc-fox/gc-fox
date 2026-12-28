@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features — gc-fox</title>
+  <meta name="description" content="What gc-fox can do: maps, route planning, dashboard, statistics, Adventure Labs, trackables and more, with screenshots.">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__brand">
+        <img src="../img/logo.svg" alt="" style="border-radius: 4px;">
+        <span class="nav__brand-text">gc-fox</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="../index.html#features">Features</a></li>
+        <li><a href="../index.html#screenshots">Screenshots</a></li>
+        <li><a href="../index.html#download">Download</a></li>
+        <li><a href="getting-started.html">Docs</a></li>
+        <li><a href="https://github.com/gc-fox/gc-fox" class="nav__cta">GitHub</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Features</h1>
+      <p>Maps, routes, statistics, Adventure Labs, trackables and more, with pictures.</p>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="container" style="max-width: 800px;">
+
+      <p>
+        A tour of what gc-fox can do. Click a picture to see it in full size.
+        Demo data: the caches on the maps are invented.
+      </p>
+      <ul>
+        <li><a href="#list">Cache list, filters and tags</a></li>
+        <li><a href="#map">Map</a></li>
+        <li><a href="#routing">Route planning</a></li>
+        <li><a href="#detail">Cache details</a></li>
+        <li><a href="#dashboard">Dashboard and calendar</a></li>
+        <li><a href="#statistics">Statistics</a></li>
+        <li><a href="#find-maps">Maps of your finds</a></li>
+        <li><a href="#adventure-labs">Adventure Labs</a></li>
+        <li><a href="#trackables">Trackables</a></li>
+        <li><a href="#logging">Logging</a></li>
+        <li><a href="#export">GPX export and Send to GPS</a></li>
+        <li><a href="#plugins">Plugins</a></li>
+      </ul>
+
+      <h2 id="list">Cache list, filters and tags</h2>
+      <p>
+        All caches live in one database. The four buttons <strong>List</strong>, <strong>List/Map</strong>,
+        <strong>List/Detail</strong> and <strong>Map</strong> at the top switch the layout; the filter stays the same.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-cache-list.webp"><img src="../img/screenshot-cache-list.webp" alt="The cache list with its quick filters" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>The cache list with its quick filters</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Quick filters</strong> above the list: type, status, size, tag, country, distance and more.</li>
+        <li><strong>Filters…</strong> opens the full filter with tabs for dates, location, attributes, logs, Adventure Labs and plugins. Save a filter under a name to use it again.</li>
+        <li><strong>Tags</strong> replace GSAK's separate databases. A cache can have as many tags as you like.</li>
+        <li><strong>Actions</strong> such as export, tagging or updating apply to the whole filter, to the visible part of the map or to the current page.</li>
+      </ul>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-filter.webp"><img src="../img/screenshot-filter.webp" alt="The filter dialog" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>The filter dialog</figcaption>
+      </figure>
+
+      <h2 id="map">Map</h2>
+      <p>
+        The map shows the caches of the current filter, with street, topographic and aerial styles.
+        Draw a rectangle, circle, polygon or corridor to select caches, then pin the area as a filter or save it.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-map-view.webp"><img src="../img/screenshot-map-view.webp" alt="Selecting caches with a drawn area" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>Selecting caches with a drawn area</figcaption>
+      </figure>
+      <p>
+        For trips without internet, download map areas under <strong>Settings → Offline Maps</strong>.
+      </p>
+
+      <h2 id="routing">Route planning</h2>
+      <p>
+        Plan a walk, a bike tour or a drive and see which caches lie along the way.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-route.webp"><img src="../img/screenshot-route.webp" alt="A bike tour with a 500 m corridor and the caches inside it" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>A bike tour with a 500 m corridor and the caches inside it</figcaption>
+      </figure>
+      <ol>
+        <li>Open the map and click the route button in the toolbar on the left.</li>
+        <li>Add stops: a saved location, an address or coordinates. You can also right-click the map or a cache and choose <strong>Add to route</strong>.</li>
+        <li>Choose the mode (walking, cycling or driving) and the width of the corridor, then click <strong>Route</strong>. gc-fox shows distance, time and ascent.</li>
+        <li>Use <strong>Pin as filter</strong> to keep only the caches along the route.</li>
+      </ol>
+      <p>
+        <strong>Table</strong> lists all stops and caches in the order you reach them, with the distance from the
+        start, also for the way back. Copy the table or download it as CSV.
+        Routes can be saved, exported as GPX, or opened in BRouter-Web for fine-tuning.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-route-itinerary.webp"><img src="../img/screenshot-route-itinerary.webp" alt="The itinerary: stops and caches in order" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>The itinerary: stops and caches in order</figcaption>
+      </figure>
+      <p>
+        Routes are calculated by the public <a href="https://brouter.de/">BRouter</a> server. This needs an internet
+        connection, and the coordinates of your stops are sent to that server.
+      </p>
+
+      <h2 id="detail">Cache details</h2>
+      <p>
+        Description, hint, attributes, waypoints, logs, your notes and corrected coordinates on one page, with its own map.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-cache-detail.webp"><img src="../img/screenshot-cache-detail.webp" alt="A mystery with corrected coordinates, shown in accordance with the owner" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>A mystery with corrected coordinates, shown in accordance with the owner</figcaption>
+      </figure>
+
+      <h2 id="dashboard">Dashboard and calendar</h2>
+      <p>
+        The dashboard is the place to start: what is coming up, what is new in your database,
+        and which cache types you have never found on today's date.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-dashboard.webp"><img src="../img/screenshot-dashboard.webp" alt="Dashboard with calendar and latest additions" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>Dashboard with calendar and latest additions</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Calendar</strong>: add all upcoming events from your database, or fill it with the days of the year on which you still need a find, per cache type. Useful for calendar challenges.</li>
+        <li><strong>Subscribe in your calendar app</strong>: Thunderbird and similar programs on the same computer stay up to date while gc-fox is running. For other calendars, download the <code>.ics</code> file.</li>
+        <li><strong>Types not found on</strong>: click a badge to see unfound caches of that type.</li>
+        <li><strong>Souvenirs</strong> and <strong>Treasures</strong>: your geocaching.com collections, with candidates from your database for unfinished treasures. This needs a geocaching.com account in the settings.</li>
+      </ul>
+      <p>
+        <strong>Tools → Event calendar…</strong> shows all upcoming events in one list.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-event-calendar.webp"><img src="../img/screenshot-event-calendar.webp" alt="The event calendar" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>The event calendar</figcaption>
+      </figure>
+
+      <h2 id="statistics">Statistics</h2>
+      <p>
+        The <strong>Statistics</strong> tab shows your finds over time, by year and month, by type, size,
+        difficulty, terrain, direction and attribute.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-statistics.webp"><img src="../img/screenshot-statistics.webp" alt="Finds over time" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>Finds over time</figcaption>
+      </figure>
+      <p>
+        <strong>D/T, Jasmer et al.</strong> has the tables for the classic challenges: difficulty/terrain, found date,
+        placed month and placed date, each for all types or a single one.
+        <strong>Find missing in DB</strong> lists the unfound caches in your database that fill a gap.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-dt-matrix.webp"><img src="../img/screenshot-dt-matrix.webp" alt="Difficulty/terrain and found-date tables" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>Difficulty/terrain and found-date tables</figcaption>
+      </figure>
+      <p>
+        <strong>360° from Location</strong> counts your finds in every direction around a place and finds caches for the
+        missing degrees. Under <strong>Settings → Dashboard</strong> you choose whether Opencaching finds and Adventure Labs count.
+      </p>
+
+      <h2 id="find-maps">Maps of your finds</h2>
+      <p>
+        The <strong>Maps</strong> tab colours the countries by number of finds. Click a country in the list to see the caches.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-find-maps.webp"><img src="../img/screenshot-find-maps.webp" alt="Finds by country" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>Finds by country</figcaption>
+      </figure>
+      <p>
+        For regions and counties, download the boundaries of a country once under <strong>Settings → Dashboard</strong>.
+      </p>
+
+      <h2 id="adventure-labs">Adventure Labs</h2>
+      <p>
+        Adventures and their stages sit next to your other caches: in the list, on the map, in filters and in exports.
+        They have their own statistics with finds over time, by country and by theme, and show which adventures you have
+        completed or only started.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-adventure-labs.webp"><img src="../img/screenshot-adventure-labs.webp" alt="Adventure Lab statistics" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>Adventure Lab statistics</figcaption>
+      </figure>
+      <p>
+        Adventures come from <a href="importing.html#adventure-lab">lab2gpx exports or a GSAK database</a>.
+        The download version cannot fetch them directly from Adventure Lab, because that needs an API access which
+        is not part of it.
+      </p>
+
+      <h2 id="trackables">Trackables</h2>
+      <p>
+        Keep track of travel bugs and geocoins: your own, those you hold, and those you have moved or discovered.
+        Filter by state, kind, series or tag, and view them as a list or on a map.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-trackables.webp"><img src="../img/screenshot-trackables.webp" alt="Your own trackables with state, location and distance" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>Your own trackables with state, location and distance</figcaption>
+      </figure>
+      <p>
+        Every trackable has a page with goal, pictures, log history and a map of its journey.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-trackable-detail.webp"><img src="../img/screenshot-trackable-detail.webp" alt="A trackable and its journey" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>A trackable and its journey</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Sync</strong> fetches your trackables from geocaching.com. This needs <a href="accounts.html">your account</a> in the settings.</li>
+        <li><strong>Log TB</strong> discovers or retrieves one or more trackables by tracking code.</li>
+        <li>When you log a cache, you can drop trackables or let them visit.</li>
+      </ul>
+
+      <h2 id="logging">Logging</h2>
+      <p>
+        Import the field notes from your GPS device or phone, edit the texts, and send all logs in one go with
+        <strong>Bulk Log</strong>.
+      </p>
+      <figure class="doc-figure">
+        <a href="../img/screenshot-bulk-logging.webp"><img src="../img/screenshot-bulk-logging.webp" alt="Logging a whole day at once" width="2400" height="1500" loading="lazy"></a>
+        <figcaption>Logging a whole day at once</figcaption>
+      </figure>
+
+      <h2 id="export">GPX export and Send to GPS</h2>
+      <p>
+        <strong>Export GPX</strong> saves the filtered caches as a file.
+        <strong>Send to GPS</strong> writes them straight to a connected Garmin device or to a folder of your choice.
+        It has not been tested with a real Garmin device yet. If you try it, please
+        <a href="https://github.com/gc-fox/gc-fox/discussions">tell us how it went</a>.
+      </p>
+
+      <h2 id="plugins">Plugins</h2>
+      <p>
+        Plugins are small Python files that add filters, tools, bulk actions, importers and exporters.
+        <strong>Plugins → Manage plugins…</strong> shows the installed ones, some examples to copy, and the API reference.
+      </p>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>&copy; 2026 gc-fox Contributors. Open source under the Apache License 2.0.</span>
+        <div class="footer__social">
+          <a href="../impressum.html">Legal notice / Impressum</a>
+          <a href="../privacy.html">Privacy / Datenschutz</a>
+          <a href="https://github.com/gc-fox/gc-fox" title="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

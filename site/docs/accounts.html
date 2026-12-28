@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linking Your Accounts — gc-fox</title>
+  <meta name="description" content="How to link gc-fox with your geocaching.com and Opencaching accounts, what it is good for, and how your passwords are stored.">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__brand">
+        <img src="../img/logo.svg" alt="" style="border-radius: 4px;">
+        <span class="nav__brand-text">gc-fox</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="../index.html#features">Features</a></li>
+        <li><a href="../index.html#screenshots">Screenshots</a></li>
+        <li><a href="../index.html#download">Download</a></li>
+        <li><a href="getting-started.html">Docs</a></li>
+        <li><a href="https://github.com/gc-fox/gc-fox" class="nav__cta">GitHub</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Linking Your Accounts</h1>
+      <p>Connect gc-fox with your geocaching.com and Opencaching accounts.</p>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="container" style="max-width: 800px;">
+
+      <h2 id="why">Do I Need This?</h2>
+      <p>
+        No account is needed to import files, filter, use the map or export to a GPS device.
+        Linking your accounts adds the following:
+      </p>
+      <ul>
+        <li><strong>Your username</strong> lets gc-fox recognize your own finds, logs and caches.</li>
+        <li>
+          <strong>Your geocaching.com password</strong> lets it send logs and sync your trackables,
+          souvenirs and treasures. With a Premium membership it can also fetch and refresh caches, load
+          Pocket Queries, and sync your ignore list and notifications.
+          Please read <a href="#risk">the risks</a> first.
+        </li>
+        <li>
+          <strong>Authorization at an Opencaching site</strong> lets it send logs there and see which
+          caches you have found.
+        </li>
+      </ul>
+      <p>
+        Looking up single Opencaching caches works without an account.
+      </p>
+      <figure class="doc-figure">
+        <img src="../img/screenshot-accounts.webp" alt="The Accounts page in the gc-fox settings, with a geocaching.com and an opencaching.de account" width="1800" height="1815" loading="lazy">
+      </figure>
+
+      <h2 id="geocaching-com">geocaching.com</h2>
+      <h3 id="risk">Read This First</h3>
+      <p>
+        <strong>gc-fox is not an authorized geocaching.com application.</strong> It signs in to the website
+        with your login and reads the pages there. The
+        <a href="https://www.geocaching.com/account/documents/termsofuse">Terms of Use</a> of geocaching.com
+        do not allow automated access without permission. In the worst case, your account could be suspended.
+      </p>
+      <p>
+        That is why this access is off until you allow it. gc-fox also sends its requests slowly on purpose
+        and does not download whole areas. If you do not want to take the risk, leave the access off
+        and import <a href="importing.html">Pocket Queries and GPX files</a> instead.
+      </p>
+      <h3>Steps</h3>
+      <ol>
+        <li>Open <strong>Settings &rarr; Accounts</strong>.</li>
+        <li>
+          At the top, enter your <strong>Geocaching username</strong> and click <strong>Save</strong>.
+        </li>
+        <li>
+          Read the note under <strong>Access to the geocaching.com website</strong>. If you agree, tick the
+          box and click <strong>Allow</strong>. You can withdraw this at any time.
+        </li>
+        <li>
+          Further down, choose <strong>geocaching.com</strong> as the platform. Enter your username
+          (not your e-mail address) and your password, leave <strong>Store in keystore</strong>
+          ticked, and click <strong>Add</strong>.
+        </li>
+        <li>
+          Your account now appears in the table. Click <strong>Test</strong> next to
+          &ldquo;Stored in keyring&rdquo;. It should answer <strong>Credentials valid</strong>.
+        </li>
+      </ol>
+      <p>
+        <strong>Good to know:</strong>
+      </p>
+      <ul>
+        <li>
+          Syncing many trackables or caches takes a while. gc-fox fetches at most 500 caches a day from
+          the website; for more, import a Pocket Query. If geocaching.com refuses some pages for a
+          time, gc-fox leaves them alone for ten minutes.
+        </li>
+        <li>
+          gc-fox needs a username and a password. Signing in through another service, such as
+          Google or Facebook, does not work here.
+        </li>
+        <li>
+          What you can load depends on your membership. Cache details, Pocket Queries, the ignore list
+          and notifications are only available to Premium members.
+        </li>
+        <li>
+          You can leave the <strong>Adventure Lab</strong> section at the bottom of the page empty.
+          Adventures come from <a href="importing.html#adventure-lab">files</a> for now.
+        </li>
+      </ul>
+
+      <h2 id="opencaching">Opencaching</h2>
+      <p>
+        gc-fox supports opencaching.de, .pl, .nl and .us, and opencache.uk. Each site has its own accounts,
+        so repeat these steps for every site you use.
+      </p>
+      <ol>
+        <li>Open <strong>Settings &rarr; Accounts</strong> and choose the site as the platform.</li>
+        <li>
+          Enter your username there and click <strong>Add</strong>. You can leave the password empty:
+          only the instant notifications need it.
+        </li>
+        <li>
+          In the table, click <strong>Inactive &mdash; Authorize</strong>. The Opencaching site
+          opens. Sign in if it asks you to, and allow access for gc-fox.
+        </li>
+        <li>
+          You return to gc-fox, and the table shows <strong>Active</strong>. The button
+          <strong>Validate</strong> checks it at any time.
+        </li>
+      </ol>
+      <p>
+        You can withdraw this permission in your account on the Opencaching site.
+      </p>
+
+      <h2 id="status">Is It Working?</h2>
+      <p>
+        At the top of every page, gc-fox shows what it is <strong>connected to</strong>:
+      </p>
+      <ul>
+        <li><strong>GC</strong> in light blue: your geocaching.com password is stored and you have allowed the access.</li>
+        <li><strong>OC</strong> in yellow: gc-fox can look up caches there, but not act for you.</li>
+        <li><strong>OC</strong> in green: the site is authorized.</li>
+      </ul>
+      <p>The display can take up to a minute to change.</p>
+
+      <h2 id="passwords">Where Are My Passwords?</h2>
+      <p>
+        Your passwords stay on your computer, in the password store of your operating system:
+        the Credential Manager on Windows, the Keychain on macOS, and GNOME Keyring or KWallet on
+        Linux. gc-fox uses each one only to sign in to the site it belongs to.
+      </p>
+      <p>
+        They are not part of the gc-fox database or its backups. If you move to another computer,
+        enter them again there.
+      </p>
+      <p>
+        To remove a login, click <strong>Delete</strong> next to the account. This deletes the stored
+        password from your computer. Your caches in gc-fox and your account on the website stay as they are.
+      </p>
+
+      <h2 id="family">Several People, One Computer</h2>
+      <p>
+        gc-fox links one account per site. If your family shares a computer, give everyone their own
+        profile with their own caches, settings and accounts:
+      </p>
+      <ol>
+        <li>
+          Open <strong>Settings &rarr; Database</strong>. At the top, under
+          <strong>Add another user</strong>, enter a name and click <strong>Create profile</strong>.
+        </li>
+        <li>
+          The new profile appears in the <strong>Profiles</strong> list. Click <strong>Switch</strong>
+          next to it. gc-fox restarts with that profile, or asks you to restart it.
+        </li>
+        <li>Link the accounts of that person as described above.</li>
+      </ol>
+      <p>
+        <strong>User</strong> at the top of every page shows the active profile. Click it to get back to the list.
+      </p>
+
+      <h2 id="problems">If Something Goes Wrong</h2>
+      <ul>
+        <li>
+          <strong>Invalid credentials:</strong> check that you can sign in on the website with the same
+          username and password. Then click <strong>Edit</strong>, enter the password again, tick
+          <strong>Store in keystore</strong> and save.
+        </li>
+        <li>
+          <strong>You changed your password on the website:</strong> enter the new one in gc-fox the same way.
+        </li>
+        <li>
+          <strong>No password store (Linux):</strong> install GNOME Keyring or KWallet, unlock it and
+          restart gc-fox.
+        </li>
+        <li>
+          <strong>Still stuck?</strong>
+          <a href="https://github.com/gc-fox/gc-fox/discussions/new?category=q-a">Ask a question</a> or
+          <a href="https://github.com/gc-fox/gc-fox/issues/new?template=bug_report.yml">report a bug</a>. Never post your password.
+        </li>
+      </ul>
+
+      <h2 id="next-steps">Next Steps</h2>
+      <ul>
+        <li><a href="importing.html">Importing Data</a> — bring in your caches</li>
+        <li><a href="features.html">Features</a> — everything gc-fox can do, with pictures</li>
+      </ul>
+
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>&copy; 2026 gc-fox Contributors. Open source under the Apache License 2.0.</span>
+        <div class="footer__social">
+          <a href="../impressum.html">Legal notice / Impressum</a>
+          <a href="../privacy.html">Privacy / Datenschutz</a>
+          <a href="https://github.com/gc-fox/gc-fox" title="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
